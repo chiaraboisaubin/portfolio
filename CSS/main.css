@@ -116,7 +116,6 @@ h2,
     margin: 1em 0;
 
     @media only screen and (min-width: 600px) {
-        padding: 0 1em;
         font-size: 4em;
     }
 }
@@ -523,7 +522,7 @@ grid-row-gap: 0px;
         grid-row-gap: 1em;
         grid-template-columns: repeat(4, 1fr);
         grid-template-rows: repeat(3, 1fr);
-        align-content: center;
+        justify-content: center;
     }
 
     @media only screen and (min-width: 1250px) {}
@@ -604,6 +603,7 @@ grid-row-gap: 0px;
 .flex {
     @media only screen and (min-width: 1000px) {
         display: flex;
+        flex-wrap: wrap;
         justify-content: space-between;
     }
 }
@@ -1198,10 +1198,7 @@ header h1 {
     display: flex;
     padding: 3.5em 4em;
     justify-content: center;
-    align-items: flex-start;
-    align-content: flex-start;
     gap: 0.625rem;
-    align-self: stretch;
     flex-wrap: wrap;
 
     @media only screen and (min-width: 600px) {
@@ -1220,7 +1217,7 @@ header h1 {
     text-align: center;
     font-size: 1em;
     font-weight: 500;
-    margin: .5em;
+    margin: .5em .5em .5em 0;
 }
 
 .list-tab {
